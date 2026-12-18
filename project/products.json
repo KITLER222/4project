@@ -1,0 +1,22 @@
+[
+    {
+        "name": "string",
+        "price": 1.0,
+        "description": "string",
+        "manufacturer": {
+            "name": "string",
+            "country": "string"
+        },
+        "id": 1
+    },
+    {
+        "name": "string",
+        "price": 1.0,
+        "description": "",
+        "manufacturer": {
+            "name": "string",
+            "country": "string"
+        },
+        "id": 3
+    }
+]
